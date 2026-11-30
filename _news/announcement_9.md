@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-We released [Open Vision Banana](https://openvisionbanana.github.io/), a fully open recipe for generative visual perception! 🍌
+We released [Open Vision Banana](https://openvisionbanana.github.io/)!&nbsp;🍌
