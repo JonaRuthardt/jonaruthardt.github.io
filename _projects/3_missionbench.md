@@ -1,7 +1,7 @@
 ---
 layout: page
 title: MissionBench
-description: Zero-Shot Mission-Level Eval for Aerial MLLM Agents
+description: End-to-end drone control benchmark for MLLMs
 img: assets/img/publication_preview/MissionBench.jpg
 importance: 3
 category: work

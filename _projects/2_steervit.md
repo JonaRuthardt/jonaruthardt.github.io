@@ -1,7 +1,7 @@
 ---
 layout: page
 title: SteerViT
-description: Steering Vision Representations with Language
+description: Guide a vision model’s focus with text
 img: assets/img/publication_preview/SteerViT.png
 importance: 1
 category: work

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: ShareLock
-description: Ultra-Lightweight CLIP-like Vision-Language Model
+description: Match images and text with less training data
 img: assets/img/publication_preview/ShareLock.png
 importance: 1
 category: work

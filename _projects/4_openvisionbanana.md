@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Open Vision Banana
-description: A Fully Open Recipe for Generative Visual Perception
+description: A recipe for sovling vision tasks with image generators
 img: assets/img/publication_preview/OpenVisionBanana.jpg
 importance: 4
 category: work
