@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Open Vision Banana
-description: A recipe for sovling vision tasks with image generators
+description: A recipe for solving vision tasks with image generators
 img: assets/img/publication_preview/OpenVisionBanana.jpg
 importance: 4
 category: work
