@@ -1,11 +1,12 @@
 {%- assign repo_owner = include.repository.owner | default: site.data.repositories.github_users.first -%}
-<div class="repo p-2">
-  <a class="repository-card" href="https://github.com/{{ repo_owner }}/{{ include.repository.name }}">
+{%- assign repo_path = repo_owner | append: '/' | append: include.repository.name | escape -%}
+<div class="repo p-2" data-github-repo="{{ repo_path }}">
+  <a class="repository-card" href="https://github.com/{{ repo_path }}">
     <span class="repository-card-title">{{ include.repository.name }}</span>
     <span class="repository-card-description">{{ include.repository.description }}</span>
     <span class="repository-card-meta">
       {% if include.repository.language %}<span><i class="fas fa-circle" aria-hidden="true"></i> {{ include.repository.language }}</span>{% endif %}
-      <span><i class="fas fa-star" aria-hidden="true"></i> {{ include.repository.stars }}</span>
+      <span><i class="fas fa-star" aria-hidden="true"></i> <span data-github-stars>{{ include.repository.stars }}</span></span>
       <span><i class="fas fa-code-branch" aria-hidden="true"></i> {{ include.repository.forks }}</span>
     </span>
   </a>

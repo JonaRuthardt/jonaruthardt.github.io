@@ -37,9 +37,10 @@ nav_order: 4
 
 {% if site.data.repositories.github_repos %}
 {% assign repositories_by_stars = site.data.repositories.github_repos | sort: "stars" | reverse %}
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center" data-github-repositories>
   {% for repo in repositories_by_stars %}
     {% include repository/repo.html repository=repo %}
   {% endfor %}
 </div>
+<script type="module" src="{{ '/assets/js/repository-stars.js' | relative_url }}"></script>
 {% endif %}
