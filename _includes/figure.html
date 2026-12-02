@@ -7,7 +7,7 @@
     <!-- See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and 
       https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images-->
     {% if site.imagemagick.enabled and is_gif != true %}
-      <source class = "responsive-img-srcset" srcset="
+      <source srcset="
       {% for i in site.imagemagick.widths -%}
       {{ img_path | relative_url }}-{{ i }}.webp {{i}}w,
       {% endfor -%}" 
@@ -26,7 +26,7 @@
       {% if include.alt %}alt="{{ include.alt }}"{% endif %}
       {% if include.title %}title="{{ include.title }}"{% endif %}
       {% if include.zoomable %}data-zoomable{% endif %}
-      onerror="this.onerror=null; $('.responsive-img-srcset').remove();"
+      onerror="this.onerror=null; this.parentElement.querySelector('source')?.remove();"
     />
   </picture>
 
